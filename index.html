@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>母亲节快乐 - 献给世上第一好妈妈苏宏伟女士</title>
+    <link rel="stylesheet" href="css/母亲节快乐.css">
+</head>
+
+<body>
+    <!-- 加载动画 -->
+    <div class="loader" id="loader">
+        <div class="loader-heart">💖</div>
+    </div>
+
+    <!-- 粒子画布 -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- 主容器 -->
+    <div class="container">
+        <!-- 头部 -->
+        <header class="header">
+            <h1>🌸 母亲节快乐 🌸</h1>
+            <p class="subtitle">献给世上第一好妈妈苏宏伟女士</p>
+        </header>
+
+        <!-- 主要内容 -->
+        <div class="main-content">
+            <!-- 祝福卡片1 -->
+            <div class="flip-card glass-card" onclick="this.classList.toggle('flipped')">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <div class="flip-text">
+                            <div style="font-size: 3em; margin-bottom: 20px;">💐</div>
+                            <div>点击翻转<br>查看祝福</div>
+                        </div>
+                    </div>
+                    <div class="flip-card-back">
+                        <div class="flip-text">
+                            感谢您多年的养育之恩<br>
+                            您的爱如春风般温暖<br>
+                            愿您永远健康美丽<br>
+                            节日快乐！❤️<br>
+                            --最帅的zdBoy
+                        </div>
+                    </div>
+                </div>
+            </div>
+      <!-- 祝福卡片2 -->
+            <div class="flip-card glass-card" onclick="this.classList.toggle('flipped')">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <div class="flip-text">
+                            <div style="font-size: 3em; margin-bottom: 20px;">🎁</div>
+                            <div>点击翻转<br>查看惊喜</div>
+                        </div>
+                    </div>
+                    <div class="flip-card-back surprise-back">
+                        <div class="surprise-content">
+                            <img src="jpg/surprise.jpg" alt="惊喜照片" class="surprise-photo" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22300%22><rect fill=%22%23ffd700%22 width=%22300%22 height=%22300%22/><text x=%2250%%22 y=%2250%%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22white%22 font-size=%2260%22>🎁</text></svg>'">
+                            <p class="surprise-text">我就是你的惊喜！！！</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 照片墙 -->
+            <div class="glass-card">
+                <h3 class="card-title">美好回忆</h3>
+                <div class="photo-wall">
+                    <div class="photo-item">📸</div>
+                    <div class="photo-item">🌺</div>
+                    <div class="photo-item">💝</div>
+                    <div class="photo-item">🎀</div>
+                    <div class="photo-item">✨</div>
+                    <div class="photo-item">🌟</div>
+                </div>
+            </div>
+
+          <!-- 母亲节诗歌 -->
+            <div class="glass-card poem-card">
+                <h3 class="card-title">📜 献给母亲的诗 📜</h3>
+                <div class="poem-content">
+                    <div class="poem-line">《岁月里的温柔》</div>
+                    <div class="poem-line">——致苏宏伟女士</div>
+                    <br>
+                    <div class="poem-stanza">
+                        <p>春风十里，不如您的笑容温暖，</p>
+                        <p>夏日炎炎，不及您的关怀清凉，</p>
+                        <p>秋叶飘零，难比您的牵挂绵长，</p>
+                        <p>冬雪皑皑，怎及您的爱意深广。</p>
+                    </div>
+                    <br>
+                    <div class="poem-stanza">
+                        <p>青丝变白发，岁月刻下痕迹，</p>
+                        <p>双手起老茧，只为儿女安康，</p>
+                        <p>眼眸含深情，照亮前行方向，</p>
+                        <p>心田种希望，孕育梦想芬芳。</p>
+                    </div>
+                    <br>
+                    <div class="poem-stanza">
+                        <p>您是那盏永不熄灭的灯，</p>
+                        <p>在黑夜中为我指引归途，</p>
+                        <p>您是那把遮风挡雨的伞，</p>
+                        <p>在风雨中护我安然无恙。</p>
+                    </div>
+                    <br>
+                    <div class="poem-stanza">
+                        <p>时光啊，请慢些走吧，</p>
+                        <p>让她的青春多停留片刻，</p>
+                        <p>岁月啊，请温柔些吧，</p>
+                        <p>别让皱纹爬上她的脸颊。</p>
+                    </div>
+                    <br>
+                    <div class="poem-ending">
+                        <p>💖 妈妈，我爱您 💖</p>
+                        <p>愿您健康长寿，幸福安康</p>
+                        <p>愿您的每一天都充满阳光</p>
+                        <p>母亲节快乐！🌸</p>
+                    </div>
+                </div>
+            </div>
+
+                   <!-- 爱的表达 -->
+            <div class="glass-card">
+                <h3 class="card-title">爱的表达</h3>
+                <div class="card-content" style="text-align: center;">
+                    <div style="font-size: 4em; margin: 20px 0;">💖</div>
+                    <p style="font-size: 1.3em; line-height: 2;">
+                        老妈<br>
+                        您辛苦了<br>
+                        我永远爱您！！！
+                    </p>
+                    <div class="audio-player-container">
+                        <audio id="loveAudio" controls>
+                            <source src="mp3/love_message.mp4" type="audio/mpeg">
+                            您的浏览器不支持音频播放
+                        </audio>
+                        <p class="audio-hint">🎵 点击播放，听我对您说</p>
+                    </div>
+                </div>
+            </div>
+
+        <!-- 互动区域 -->
+        <div class="interactive-section">
+            <button class="love-button" id="loveButton" onclick="sendLove()">
+                💝 送出你的爱 💝
+            </button>
+            <div class="counter">
+                已送出 <span id="loveCount">0</span> 个爱心
+            </div>
+        </div>
+
+        <!-- 底部祝福 -->
+        <div class="footer-message">
+            <p>🌸 在这个特别的日子里 🌸</p>
+            <p>向 <span class="highlight">苏宏伟 女士</span> 致以最诚挚的祝福</p>
+            <p>愿您的生活如诗如画</p>
+            <p>愿您的笑容永远灿烂</p>
+            <p style="margin-top: 30px; font-size: 1.8em; color: #ffd700;">
+                母亲节快乐！💐💐💐
+            </p>
+        </div>
+    </div>
+
+    <!-- 音乐控制 -->
+    <div class="music-control" id="musicControl" onclick="toggleMusic()">
+        🎵
+    </div>
+    <!-- 背景音乐 -->
+    <audio id="bgMusic" loop>
+        <source src="mp3/mother.mp4" type="audio/mp4">
+        您的浏览器不支持音频播放
+    </audio>
+
+    <!-- 照片展示遮罩层 -->
+    <div class="photo-overlay" id="photoOverlay">
+        <div class="close-overlay" onclick="closePhotoOverlay()">✕</div>
+        <div class="photo-overlay-content">
+            <h2 class="photo-overlay-title">📸 美好回忆相册 📸</h2>
+            <div class="photo-gallery" id="photoGallery">
+                <!-- 照片将通过JavaScript动态添加 -->
+            </div>
+        </div>
+    </div>
+
+    <!-- 单张照片放大查看遮罩层 -->
+    <div class="single-photo-overlay" id="singlePhotoOverlay">
+        <div class="close-single-photo" onclick="closeSinglePhoto()">✕</div>
+        <div class="navigation-btn prev-btn" onclick="showPrevPhoto()">◀</div>
+        <div class="navigation-btn next-btn" onclick="showNextPhoto()">▶</div>
+        <img id="singlePhotoImg" src="" alt="放大照片">
+        <div class="photo-counter" id="photoCounter"></div>
+    </div>
+
+
+    <script>
+        // 页面加载完成后隐藏loader
+        window.addEventListener('load', () => {
+            setTimeout(() => {
+                document.getElementById('loader').classList.add('hidden');
+            }, 1500);
+        });
+
+        // 粒子效果
+        const canvas = document.getElementById('particles-canvas');
+        const ctx = canvas.getContext('2d');
+        let particles = [];
+
+        function resizeCanvas() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        }
+
+        resizeCanvas();
+        window.addEventListener('resize', resizeCanvas);
+
+        class Particle {
+            constructor() {
+                this.x = Math.random() * canvas.width;
+                this.y = Math.random() * canvas.height;
+                this.size = Math.random() * 3 + 1;
+                this.speedX = Math.random() * 2 - 1;
+                this.speedY = Math.random() * 2 - 1;
+                this.color = `rgba(255, ${Math.floor(Math.random() * 100 + 155)}, ${Math.floor(Math.random() * 100 + 155)}, ${Math.random() * 0.5 + 0.3})`;
+            }
+
+            update() {
+                this.x += this.speedX;
+                this.y += this.speedY;
+
+                if (this.x > canvas.width) this.x = 0;
+                if (this.x < 0) this.x = canvas.width;
+                if (this.y > canvas.height) this.y = 0;
+                if (this.y < 0) this.y = canvas.height;
+            }
+
+            draw() {
+                ctx.fillStyle = this.color;
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+                ctx.fill();
+            }
+        }
+
+        function initParticles() {
+            for (let i = 0; i < 100; i++) {
+                particles.push(new Particle());
+            }
+        }
+
+        function animateParticles() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            particles.forEach(particle => {
+                particle.update();
+                particle.draw();
+            });
+            requestAnimationFrame(animateParticles);
+        }
+
+        initParticles();
+        animateParticles();
+
+        // 爱心雨效果
+        function createHeartRain() {
+            const hearts = ['💖', '💕', '💗', '💝', '💘'];
+            setInterval(() => {
+                const heart = document.createElement('div');
+                heart.className = 'heart-rain';
+                heart.textContent = hearts[Math.floor(Math.random() * hearts.length)];
+                heart.style.left = Math.random() * 100 + '%';
+                heart.style.animationDuration = (Math.random() * 3 + 3) + 's';
+                heart.style.opacity = Math.random() * 0.5 + 0.3;
+                document.body.appendChild(heart);
+
+                setTimeout(() => {
+                    heart.remove();
+                }, 6000);
+            }, 500);
+        }
+
+        createHeartRain();
+
+        // 送爱心功能
+        let loveCount = 0;
+        function sendLove() {
+            loveCount++;
+            document.getElementById('loveCount').textContent = loveCount;
+
+            // 创建浮动爱心
+            const button = document.getElementById('loveButton');
+            const rect = button.getBoundingClientRect();
+
+            for (let i = 0; i < 5; i++) {
+                setTimeout(() => {
+                    const heart = document.createElement('div');
+                    heart.className = 'floating-heart';
+                    heart.textContent = ['💖', '💕', '💗', '💝', '💘'][Math.floor(Math.random() * 5)];
+                    heart.style.left = (rect.left + rect.width / 2 + (Math.random() - 0.5) * 100) + 'px';
+                    heart.style.top = rect.top + 'px';
+                    document.body.appendChild(heart);
+
+                    setTimeout(() => {
+                        heart.remove();
+                    }, 3000);
+                }, i * 100);
+            }
+
+            // 按钮动画
+            button.style.transform = 'scale(0.95)';
+            setTimeout(() => {
+                button.style.transform = '';
+            }, 150);
+        }
+
+        // 音乐控制
+        let isPlaying = false;
+        const bgMusic = document.getElementById('bgMusic');
+
+        function toggleMusic() {
+            const control = document.getElementById('musicControl');
+
+            if (isPlaying) {
+                bgMusic.pause();//暂停
+                control.classList.remove('playing');
+                control.textContent = '🎵';
+                isPlaying = false;
+            } else {
+                bgMusic.play().then(() => {
+                    control.classList.add('playing');
+                    control.textContent = '🎶';
+                    isPlaying = true;
+                }).catch(error => {
+                    console.log('音频播放失败:', error);
+                    alert('请点击页面任意位置后再尝试播放音乐');
+                });
+            }
+        }
+
+        // 鼠标跟随效果
+        document.addEventListener('mousemove', (e) => {
+            if (Math.random() > 0.95) {
+                const sparkle = document.createElement('div');
+                sparkle.style.position = 'fixed';
+                sparkle.style.left = e.clientX + 'px';
+                sparkle.style.top = e.clientY + 'px';
+                sparkle.style.pointerEvents = 'none';
+                sparkle.style.fontSize = '20px';
+                sparkle.textContent = '✨';
+                sparkle.style.animation = 'float-up 1s ease-out forwards';
+                sparkle.style.zIndex = '999';
+                document.body.appendChild(sparkle);
+
+                setTimeout(() => {
+                    sparkle.remove();
+                }, 1000);
+            }
+        });
+
+        // 照片墙点击效果
+        document.querySelectorAll('.photo-item').forEach(item => {
+            item.addEventListener('click', function () {
+                this.style.transform = 'scale(1.2) rotate(10deg)';
+                setTimeout(() => {
+                    this.style.transform = '';
+                }, 300);
+            });
+        });
+        // 照片墙数据 - 您可以修改这些路径为实际的照片路径
+        const photoData = [
+            'jpg/mother1.jpg',
+            'jpg/mother2.jpg',
+            'jpg/mother3.jpg',
+            'jpg/mother4.jpg',
+            'jpg/mother5.jpg',
+            'jpg/mother6.jpg',
+            'jpg/mother7.jpg',
+            'jpg/mother8.jpg',
+            'jpg/mother9.jpg',
+            'jpg/mother10.jpg'
+        ];
+        let currentPhotoIndex = 0;
+           // 打开照片展示
+        function openPhotoOverlay() {
+            const overlay = document.getElementById('photoOverlay');
+            const gallery = document.getElementById('photoGallery');
+
+            // 清空现有内容
+            gallery.innerHTML = '';
+
+            // 动态创建照片元素
+            photoData.forEach((photoPath, index) => {
+                const img = document.createElement('img');
+                img.src = photoPath;
+                img.className = 'gallery-photo';
+                img.alt = `美好回忆 ${index + 1}`;
+                img.style.animationDelay = `${index * 0.15}s`;
+                
+                // 添加点击事件，点击后放大查看
+                img.addEventListener('click', () => {
+                    openSinglePhoto(index);
+                });
+
+                // 如果图片加载失败，显示占位符
+                img.onerror = function () {
+                    this.src = 'data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300"><rect fill="%23ff6b6b" width="300" height="300"/><text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="white" font-size="40">📷</text></svg>';
+                };
+
+                gallery.appendChild(img);
+            });
+
+            // 显示遮罩层
+            overlay.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        // 关闭照片展示
+        function closePhotoOverlay() {
+            const overlay = document.getElementById('photoOverlay');
+            overlay.classList.remove('active');
+            document.body.style.overflow = ''; // 恢复滚动
+        }
+        // 打开单张照片放大查看
+        function openSinglePhoto(index) {
+            currentPhotoIndex = index;
+            const overlay = document.getElementById('singlePhotoOverlay');
+            const img = document.getElementById('singlePhotoImg');
+            const counter = document.getElementById('photoCounter');
+
+            img.src = photoData[currentPhotoIndex];
+            counter.textContent = `${currentPhotoIndex + 1} / ${photoData.length}`;
+
+            overlay.classList.add('active');
+        }
+
+        // 关闭单张照片查看
+        function closeSinglePhoto() {
+            const overlay = document.getElementById('singlePhotoOverlay');
+            overlay.classList.remove('active');
+        }
+
+        // 显示上一张照片
+        function showPrevPhoto() {
+            currentPhotoIndex = (currentPhotoIndex - 1 + photoData.length) % photoData.length;
+            updateSinglePhoto();
+        }
+
+        // 显示下一张照片
+        function showNextPhoto() {
+            currentPhotoIndex = (currentPhotoIndex + 1) % photoData.length;
+            updateSinglePhoto();
+        }
+
+        // 更新单张照片显示
+        function updateSinglePhoto() {
+            const img = document.getElementById('singlePhotoImg');
+            const counter = document.getElementById('photoCounter');
+
+            // 添加淡出效果
+            img.style.opacity = '0';
+            img.style.transform = 'scale(0.8)';
+
+            setTimeout(() => {
+                img.src = photoData[currentPhotoIndex];
+                counter.textContent = `${currentPhotoIndex + 1} / ${photoData.length}`;
+
+                // 重新触发动画
+                img.style.animation = 'none';
+                setTimeout(() => {
+                    img.style.animation = 'zoomIn 0.3s ease-out';
+                    img.style.opacity = '1';
+                    img.style.transform = 'scale(1)';
+                }, 50);
+            }, 150);
+        }
+        // 点击遮罩层背景也可以关闭
+        document.getElementById('photoOverlay').addEventListener('click', function (e) {
+            if (e.target === this) {
+                closePhotoOverlay();
+            }
+        });
+
+     // ESC键关闭
+        document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape') {
+                closePhotoOverlay();
+                closeSinglePhoto();
+            }
+            // 左右箭头键切换照片
+            if (document.getElementById('singlePhotoOverlay').classList.contains('active')) {
+                if (e.key === 'ArrowLeft') {
+                    showPrevPhoto();
+                } else if (e.key === 'ArrowRight') {
+                    showNextPhoto();
+                }
+            }
+        });
+
+
+        // ... existing code ...
+
+        // 照片墙点击效果
+        document.querySelectorAll('.photo-item').forEach(item => {
+            item.addEventListener('click', function () {
+                this.style.transform = 'scale(1.2) rotate(10deg)';
+                setTimeout(() => {
+                    this.style.transform = '';
+                    // 打开照片展示
+                    openPhotoOverlay();
+                }, 300);
+            });
+        });
+
+
+        // 添加打字机效果
+        const subtitle = document.querySelector('.subtitle');
+        const originalText = subtitle.textContent;
+        subtitle.textContent = '';
+        let charIndex = 0;
+
+        function typeWriter() {
+            if (charIndex < originalText.length) {
+                subtitle.textContent += originalText.charAt(charIndex);
+                charIndex++;
+                setTimeout(typeWriter, 100);
+            }
+        }
+
+        setTimeout(typeWriter, 2000);
+    </script>
+</body>
+
+</html>

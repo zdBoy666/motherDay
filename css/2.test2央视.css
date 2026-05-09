@@ -1,0 +1,16 @@
+.cls{
+  color: rgb(0, 0, 255);
+}
+/* 让超标签的下划线消失 */
+a:link{
+    text-decoration: none;
+        margin-right: 20px;
+}
+/* 设置段落行高2倍，首段缩进2em */
+p{
+    line-height: 2;
+    text-indent: 2em;
+}
+body{
+  background: linear-gradient(135deg, #a8edea 0%, #fed6e3 50%, #d299c2 100%);
+}
